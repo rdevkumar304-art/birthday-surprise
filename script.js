@@ -1,6 +1,6 @@
 (()=>{'use strict';
 const $=id=>document.getElementById(id), R=Math.random;
-const PHOTOS=['1.png','2.jpg','3.png','4.png','5.png','6.png','7.jpg'].map(n=>'assets/photos/'+n);
+const PHOTOS=['1.png','2.jpg','3.png','4.png','5.png','6.png','7.jpg'].map(n=>''+n);
 const SETS={memory:PHOTOS.slice(0,6),special:PHOTOS.slice(6)};
 const low=(navigator.hardwareConcurrency||4)<=4;
 let scene3,cam,ren,groups={},now='station',idx=0,set=SETS.memory,busy=false,openT=-1,frames=[],train,lid,clockHands=[],scenery=[],bursts=[],confetti,flames=[],stars,look;
