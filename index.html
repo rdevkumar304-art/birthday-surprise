@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Birthday Time Machine</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Jost:wght@400;500&display=swap">
+<link rel="stylesheet" href="styles.css"></head><body>
+<canvas id="gl"></canvas><div id="fade"></div>
+<div id="loader"><p>Winding the clock</p><progress id="bar" max="100" value="0"></progress><span id="pct">0%</span></div>
+<header><button id="home" hidden>Time machine</button><button id="music" disabled>Music</button><button id="mute" disabled>Mute</button></header>
+<main id="ui" aria-live="polite"></main>
+<div id="box" hidden role="dialog" aria-modal="true" aria-label="Memory"><figure><img id="big" alt="Memory photo"></figure>
+<nav><button id="prev">Previous</button><button id="close">Close</button><button id="next">Next</button></nav></div>
+<audio id="song" loop preload="metadata" src="assets/music.mp3"></audio>
+<script src="assets/js/three.min.js"></script><script src="script.js"></script></body></html>
